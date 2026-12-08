@@ -1,0 +1,36 @@
+// let name = "vansh"
+// console.log(name);
+
+// console.log(document);
+
+
+
+//PROGRAMMING LANGUAGE ==> JAVASCRIPT !!
+
+// function calculateTotal(price, quantity) {
+//     return price * quantity;
+// }
+
+// let total = calculateTotal(500, 4);
+
+// console.log(total);
+
+
+
+// let a = 10;
+// let b = 20;
+// console.log(10+20);
+
+//first program!
+
+console.log("Welcome to Node.js");
+
+let name = "Shiraz Hotel";
+
+console.log("Project Name:", name);
+
+function welcome() {
+    console.log("Backend Development Started");
+}
+
+welcome();
