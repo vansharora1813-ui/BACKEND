@@ -23,14 +23,20 @@
 
 //first program!
 
-console.log("Welcome to Node.js");
+// console.log("Welcome to Node.js");
 
-let name = "Shiraz Hotel";
+// let name = "Shiraz Hotel";
 
-console.log("Project Name:", name);
+// console.log("Project Name:", name);
 
-function welcome() {
-    console.log("Backend Development Started");
-}
+// function welcome() {
+//     console.log("Backend Development Started");
+// }
 
-welcome();
+// welcome();
+
+//understanding modules ::
+
+
+const ans = require('./calculations')
+console.log(ans(10,20));

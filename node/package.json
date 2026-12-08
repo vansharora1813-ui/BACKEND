@@ -5,8 +5,8 @@
   "main": "app.js",
   "scripts": {
     "vansh": "node app.js",
-    "calculation": "node sum.js" , 
-    "dev" : "nodemon sum.js"
+    "calculation": "node calculations.js" , 
+    "dev" : "nodemon calculations.js"
   },
   "keywords": [],
   "author": "",
