@@ -48,5 +48,5 @@
 //   console.log(calculateTotal(2000, 3));
 
 
-import {Add} from "./functions.js" ; 
+import {Add} from "./FUNCTIONS/functions/add.js" ; 
 console.log(Add(10,20));
