@@ -38,5 +38,15 @@
 //understanding modules ::
 
 
-const ans = require('./calculations')
-console.log(ans(10,20));
+// const ans = require('./calculations')
+// console.log(ans(10,20));
+
+
+// import {successMessage,errorMessage, calculateTotal} from './functions.js'; 
+// console.log(successMessage("Room added successfully"));
+//  console.log(errorMessage("Room not found"));
+//   console.log(calculateTotal(2000, 3));
+
+
+import {Add} from "./functions.js" ; 
+console.log(Add(10,20));

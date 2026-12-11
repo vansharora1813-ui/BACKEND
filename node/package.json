@@ -1,17 +1,18 @@
+
 {
   "name": "node",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "main": "app.js",
   "scripts": {
     "vansh": "node app.js",
-    "calculation": "node calculations.js" , 
-    "dev" : "nodemon calculations.js"
+    "calculation": "node calculations.js",
+    "dev": "nodemon calculations.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
     "nodemon": "^3.1.14"
   }
