@@ -48,5 +48,126 @@
 //   console.log(calculateTotal(2000, 3));
 
 
-import {Add} from "./FUNCTIONS/functions/add.js" ; 
-console.log(Add(10,20));
+// import {Add} from "./FUNCTIONS/functions/add.js" ; 
+// console.log(Add(10,20));
+
+//use of ../ :
+
+// export function greet(){
+//     console.log("HEY HOW ARE YOU MANVI ? ")
+// }
+
+//creating my first file !!
+import fs from"node:fs" ;
+// fs.writeFileSync(
+//     "demo.txt",
+//     "created my first file" , 
+// )
+// fs.writeFileSync(
+//     "demo.txt",
+//     "created my second file" , 
+// )
+// console.log("FILE CREATED SUCCESSFULLY !!")
+
+//writing json into files !!
+
+// const users = {
+//     name: 'VANSH' ,
+//     id : "36" ,
+//     course : "CSE" ,
+// }
+// fs.writeFileSync( 
+//     "users.json" , 
+//      JSON.stringify(users, null, 2)
+// );
+
+// Argument	Purpose	Required?
+// value	Data to convert into JSON	Yes
+// replacer	Filter or modify properties	No
+// space	Control indentation	No
+
+//the arguments passed in stringify :
+
+// 1. What exactly is a flag?
+// A flag is an instruction provided to Node.js that determines how a file should be opened and what operations should be permitted on it.
+
+//by default the flag is w 
+
+//what if we use wx ?? 
+// as a flag 
+
+// if we use wx as flag ==> means write with exclusive mode
+// if file already exists then there will be no overriding of content !
+
+// fs.writeFileSync("demo.txt" , "INVOICE100" , 
+//     { 
+//         flag : "w"
+//     }
+// );
+// fs.writeFileSync("demo.txt" , "INVOICE101" , 
+//     { 
+//         flag : "a"
+//     }
+// );
+// fs.writeFileSync("demo.txt" , "INVOICE101" , 
+//     { 
+//         flag : "wx" //write exclusive !!
+//     }
+// );
+
+//enoent error !!
+//this error arises when there is no file existing and you are trying to do read operations on it !!
+//exxist !!
+//this error arises when  we do flag = "wx" mode !!
+//enospc :
+//this error arises when there is no space left on the device @
+//eisdir:
+//expected a file but recieving a directory @
+//now for these errors there is exception handling !
+
+// try{
+//     const data = fs.readFileSync("missing.txt" , "utf-8");
+//     console.log(data);
+// }
+
+// catch (error) {
+//     console.log("SOMETHING WENT WRONG !")
+// }
+
+// console.log("PROGRAM COMPLETED !!")
+
+
+import fs from 'node:fs';
+
+try {
+    fs.writeFileSync('invoice.txt', 'Invoice101', {
+        flag: 'wx'
+    });
+
+    console.log("Invoice generated successfully");
+}
+catch (error) {
+
+    if (error.code === 'EEXIST') {
+        console.log("Invoice already exists");
+    }
+
+    else if (error.code === 'ENOENT') {
+        console.log("Required directory does not exist");
+    }
+
+    else if (error.code === 'EACCES') {
+        console.log("Permission denied");
+    }
+
+    else {
+        console.log("Unexpected error:", error.message);
+    }
+}
+
+
+
+
+
+
+
