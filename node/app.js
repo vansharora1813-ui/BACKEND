@@ -58,7 +58,7 @@
 // }
 
 //creating my first file !!
-import fs, { readFileSync } from"node:fs" ;
+// import fs, { readFileSync } from"node:fs" ;
 // fs.writeFileSync(
 //     "demo.txt",
 //     "created my first file" , 
@@ -170,7 +170,7 @@ import fs, { readFileSync } from"node:fs" ;
 
 //read a normal file from directory !
 
-fs.writeFileSync("demo.txt" , "hello manvi how are youu ? ");
+// fs.writeFileSync("demo.txt" , "hello manvi how are youu ? ");
 // const data = readFileSync("demo.txt" , "utf-8");
 // console.log(data);
 // console.log("PROGRAM EXECUTED COMPLETLY !")
@@ -203,15 +203,94 @@ fs.writeFileSync("demo.txt" , "hello manvi how are youu ? ");
 
 //NOW HANDLING JSON DATA WHILE READING FILESS !!
 
-const user = {
-    name : "VANSH" , 
-    class : "MTECH" , 
-    rollno : "40" ,
-}
-fs.writeFileSync("demo.json" , JSON.stringify(user));
-const data = fs.readFileSync("demo.json" , "utf-8");
-const parsedData = JSON.parse(data);
-console.log(parsedData.name);
+// const user = {
+//     name : "VANSH" , 
+//     class : "MTECH" , 
+//     rollno : "40" ,
+// }
+// fs.writeFileSync("demo.json" , JSON.stringify(user));
+// const data = fs.readFileSync("demo.json" , "utf-8");
+// const parsedData = JSON.parse(data);
+// console.log(parsedData.name);
+
+
+//importing path :
+// import path from "node:path" ; 
+
+// const data = path.join("uploads" , "images", "photo.jpg");
+// console.log(data);
+
+
+// import path from "node:path" ; 
+// const filepath = path.resolve("uploads" , "images" , "photos.jpg");
+// console.log(filepath);
+
+
+//using fs and path ikathe !!
+//most useful for dynamic data :-
+
+// import fs from "node:fs" ; 
+// import path from "node:path" ; 
+
+// const filepath = path.join("uploads" , "vansh.json");
+// const users = {
+//     name : "vansh" ,
+//     class : "mtech" ,
+// }
+
+// const ans = fs.writeFileSync(filepath , JSON.stringify(users));
+// console.log(users);
+
+//functions of path :- 
+
+// import path from "node:path" ; 
+// const filepath = "uploads/user/vansh.json" ; 
+// console.log(path.basename(filepath)); //output will be vansh.json
+
+// //we can also remove the suffix by giving that as a second argument
+// // in basename function
+
+// console.log(path.basename(filepath , '.json'));
+
+// real time application in backend applications :
+//suppose yo are storing user dataa as "uploads/name/vansh.json"
+//and you want to display only the folder that user currently inside is
+
+
+//path.dirname():
+//gives the directory where the user currently is : 
+
+// import path from "node:path" ;
+// const filename = "uploads/name/vansh.json" ; 
+// console.log(path.dirname(filename));
+
+
+//path.extname :
+//real life applications : 
+// import path from "node:path";
+
+// const filename = "profile.JPG";
+
+// const extension = path.extname(filename).toLowerCase();
+
+// const allowedExtensions = [".jpg", ".jpeg", ".png"];
+
+// if (allowedExtensions.includes(extension)) {
+//     console.log("Allowed extension");
+// } else {
+//     console.log("Unsupported extension");
+// }
+
+
+// path.parse():
+
+//instead of calling multiple path methofs individually i can extract most
+// information in one go be using parse 
+
+
+import path from "node:path" ; 
+const filename = "uploads/name/vansh.jpg" ; 
+console.log(path.parse(filename));
 
 
 

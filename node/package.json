@@ -6,7 +6,7 @@
   "type": "module",
   "main": "app.js",
   "scripts": {
-    "vansh": "node app.js",
+    "vansh": "nodemon app.js",
     "calculation": "node calculations.js",
     "dev": "nodemon calculations.js"
   },
