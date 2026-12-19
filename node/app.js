@@ -288,11 +288,64 @@
 // information in one go be using parse 
 
 
-import path from "node:path" ; 
-const filename = "uploads/name/vansh.jpg" ; 
-console.log(path.parse(filename));
+// import path from "node:path" ; 
+// const filename = "uploads/name/vansh.jpg" ; 
+// console.log(path.parse(filename));
 
 
+// now lets move to os module :- 
+//that is operating system module..
+
+//os module is inbuilt module which provides information about the
+// device on which our js function is running
+
+// // os name : 
+
+// import os from "node:os" ; 
+// console.log(os.platform());
+
+//supoose i am making a website on weindows and want to deploy it on linux so i have to use this..
+
+import os from"node:os";
+// console.log(os.platform());
+
+// console.log(os.arch())
+
+// console.log(os.freemem()) //returns free memory in bytes !
+
+// console.log(os.totalmem()) //return total memory in bytes !
+
+//converting it to gb:
+
+// const ans = os.totalmem() / 1024**(3) ;
+// console.log(ans)
+
+// const ans= os.freemem() / 1024**(3);
+// console.log(ans)
+
+
+
+//that example of combining everything from that functions.js we ge t
+// import fs from "node:fs";
+
+// import {
+//     DeleteFile,
+//     getSystemInfo,
+//     createFiles,
+//     readFiles
+// } from "./FUNCTIONS/functions.js";
+
+// if (!fs.existsSync("uploads")) {
+//     fs.mkdirSync("uploads");
+// }
+
+// createFiles("guest.txt", "Guest Name: Rahul");
+
+// readFiles("guest.txt");
+
+// console.log(getSystemInfo());
+
+// // console.log(DeleteFile("guest.txt"));
 
 
 
